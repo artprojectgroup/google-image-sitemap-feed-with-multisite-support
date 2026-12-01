@@ -63,6 +63,8 @@ En nuestra web encontrarás más sobre [**APG Google Image Sitemap Feed**](https
 
 Tienes la [documentación completa](https://artprojectgroup.es/documentacion/apg-google-image-sitemap-feed), con todo lo que hace explicado uno a uno.
 
+Y puedes probarlo ya en la [demo](https://demos.artprojectgroup.es/google-image-sitemap-feed-with-multisite-support/): un WordPress completo que se abre en tu propio navegador, con el plugin ya instalado y configurado.
+
 ### Comentarios
 
 Cuéntanos qué te parece en:
