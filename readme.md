@@ -169,7 +169,7 @@ Sí, con **Google XML Sitemaps**. Ese plugin reclama todos los tipos de sitemap 
 
 - Pequeños arreglos.
 
-### 2.0
+### 2.0.0
 
 - Adecuación de la nueva estructura de datos.
 - Generación de múltiples sitemaps por cada 1.000 imágenes.
@@ -191,7 +191,7 @@ Sí, con **Google XML Sitemaps**. Ese plugin reclama todos los tipos de sitemap 
 - Actualización del paquete de fuentes. Nuevo icono de Google+.
 - Actualización de las traducciones.
 
-### 1.2
+### 1.2.0
 
 - Modificación de la estructura interna del plugin para ajustarse a los estándares de WordPress.
 
@@ -199,7 +199,7 @@ Sí, con **Google XML Sitemaps**. Ese plugin reclama todos los tipos de sitemap 
 
 - Añadido borrado de caché al publicar nuevo contenido.
 
-### 1.1
+### 1.1.0
 
 - Arreglo de error que provocaba un mensaje de error en versiones superiores a la 5.2 de PHP.
 
@@ -207,11 +207,11 @@ Sí, con **Google XML Sitemaps**. Ese plugin reclama todos los tipos de sitemap 
 
 - Arreglo de error que provocaba que no se mostraran las URLs correctas en las entradas con múltiples imágenes.
 
-### 1.0
+### 1.0.0
 
 - Soporte del plugin [Media File Renamer](https://wordpress.org/plugins/media-file-renamer/).
 
-### 0.9
+### 0.9.0
 
 - Arreglo de error que borraba toda la configuración al desactivar el plugin.
 - Corrección menor que evita la aparición de un código de error al recopilar información sobre el plugin.
@@ -221,39 +221,39 @@ Sí, con **Google XML Sitemaps**. Ese plugin reclama todos los tipos de sitemap 
 
 - Cambio del enlace de donación.
 
-### 0.8
+### 0.8.0
 
 - Añadida nueva función que limpia la base de datos al desinstalar el plugin.
 
-### 0.7
+### 0.7.0
 
 - Arreglo en la codificación de las entidades RSS.
 
-### 0.6
+### 0.6.0
 
 - Arreglos menores en el código.
 
-### 0.5
+### 0.5.0
 
 - Actualización de las hojas de estilo acorde al nuevo WordPress 8.
 - Arreglo de pequeños errores en el código.
 
-### 0.4
+### 0.4.0
 
 - Inclusión de nuevos botones y enlaces.
 
-### 0.3
+### 0.3.0
 
 - Pequeños arreglos de código.
 - Pequeño arreglo de la traducción.
 
-### 0.2
+### 0.2.0
 
 - Pequeñas modificaciones y arreglos de código.
 - Inclusión de enlaces.
 - Actualización de los textos de información.
 
-### 0.1
+### 0.1.0
 
 - Versión inicial.
 

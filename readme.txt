@@ -126,7 +126,7 @@ Yes, with **Google XML Sitemaps**. That plugin claims every possible sitemap typ
 * Minor fixes.
 = 2.0.1 =
 * Minor fixes.
-= 2.0 =
+= 2.0.0 =
 * Adapted to the new data structure.
 * Multiple sitemaps generated every 1,000 images.
 = 1.2.0.4 =
@@ -138,41 +138,41 @@ Yes, with **Google XML Sitemaps**. That plugin claims every possible sitemap typ
 = 1.2.0.1 =
 * Updated the font package. New Google+ icon.
 * Updated translations.
-= 1.2 =
+= 1.2.0 =
 * Reorganised the plugin internals to follow the WordPress standards.
 = 1.1.1 =
 * Cache is now cleared when new content is published.
-= 1.1 =
+= 1.1.0 =
 * Fixed an error that raised a warning on PHP above 5.2.
 = 1.0.1 =
 * Fixed an error that printed the wrong URLs on entries with several images.
-= 1.0 =
+= 1.0.0 =
 * Support for the [Media File Renamer](https://wordpress.org/plugins/media-file-renamer/) plugin.
-= 0.9 =
+= 0.9.0 =
 * Fixed an error that wiped the whole configuration when deactivating the plugin.
 * Minor fix that avoided an error code while collecting information about the plugin.
 * Queries improved with the WordPress Transients API.
 = 0.8.1 =
 * Changed the donation link.
-= 0.8 =
+= 0.8.0 =
 * New function that cleans the database when uninstalling the plugin.
-= 0.7 =
+= 0.7.0 =
 * Fixed the encoding of the RSS entities.
-= 0.6 =
+= 0.6.0 =
 * Minor code fixes.
-= 0.5 =
+= 0.5.0 =
 * Stylesheets updated for the new WordPress 8.
 * Minor code fixes.
-= 0.4 =
+= 0.4.0 =
 * New buttons and links.
-= 0.3 =
+= 0.3.0 =
 * Minor code fixes.
 * Minor translation fix.
-= 0.2 =
+= 0.2.0 =
 * Minor changes and code fixes.
 * New links.
 * Updated the information texts.
-= 0.1 =
+= 0.1.0 =
 * First release.
 
 == Upgrade Notice ==
